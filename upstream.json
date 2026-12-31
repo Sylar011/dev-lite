@@ -7,6 +7,7 @@
       "skills/engineering/tdd/SKILL.md": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
       "skills/engineering/diagnosing-bugs/SKILL.md": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
       "skills/engineering/code-review/SKILL.md": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5",
+      "skills/engineering/codebase-design/SKILL.md": "3f63c8146dd2604b419c929e9876b90c30d410e9",
       "LICENSE": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
     }
   },
@@ -16,6 +17,7 @@
     "files": {
       "skills/ponytail/SKILL.md": "d64edd32265ba21cbf5270158f04e97d96925f27",
       "skills/ponytail-review/SKILL.md": "5e48062dbf559a65a71d1fdcb98b58fac5d3e35d",
+      "skills/ponytail-debt/SKILL.md": "3124f520a65d2a4fa75a2f5db6225c38ebdb8620",
       "LICENSE": "715d483338cea4365f0d91a27799cf61226d6bcf"
     }
   },
@@ -28,6 +30,13 @@
       "pstack/skills/principle-prove-it-works/SKILL.md": "1c293b3c3ad0f7cb021858b17e7588d30a0a1acb",
       "pstack/skills/correct/SKILL.md": "c45e06f48a0982ae19f92c6e83a8cd05988097a3",
       "pstack/skills/benchmark-checklist/SKILL.md": "88546fa684c003625a13d61b975ced97b8fcb90e",
+      "pstack/skills/create-verification-skill/SKILL.md": "140d033a001e8d27acd14b06004506c43053b199",
+      "pstack/skills/maintain-verification-skill/SKILL.md": "a2680b91fead45a0b4963d8c367a854956bea59d",
+      "pstack/skills/principle-attack-the-premise/SKILL.md": "5ee25b02e701ca3e304122248a412d2372ab097c",
+      "pstack/skills/principle-make-operations-idempotent/SKILL.md": "7c61fe4b203bfae1de7db570af4c57fd0ba0a3d3",
+      "pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md": "6a4c3b876b694097a12003996588f557d2b55d0e",
+      "pstack/skills/principle-test-behavior-not-implementation/SKILL.md": "094b9427aa64294afd64d83e9495a5ee303631e0",
+      "pstack/skills/principle-fix-root-causes/SKILL.md": "b5e41168eb5944f583cf1d225e39552a48473dfe",
       "pstack/LICENSE": "6b5400237fdf6545be0b8fae370d6f2fcff8fb25"
     }
   }
