@@ -1,0 +1,34 @@
+[
+  {
+    "repo": "mattpocock/skills",
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+    "files": {
+      "skills/productivity/grilling/SKILL.md": "bfbc297f16d840487f8682b91d40cd8004b1f8ce",
+      "skills/engineering/tdd/SKILL.md": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
+      "skills/engineering/diagnosing-bugs/SKILL.md": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
+      "skills/engineering/code-review/SKILL.md": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5",
+      "LICENSE": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
+    }
+  },
+  {
+    "repo": "DietrichGebert/ponytail",
+    "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+    "files": {
+      "skills/ponytail/SKILL.md": "d64edd32265ba21cbf5270158f04e97d96925f27",
+      "skills/ponytail-review/SKILL.md": "5e48062dbf559a65a71d1fdcb98b58fac5d3e35d",
+      "LICENSE": "715d483338cea4365f0d91a27799cf61226d6bcf"
+    }
+  },
+  {
+    "repo": "cursor/plugins",
+    "commit": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "files": {
+      "pstack/skills/sharpen/SKILL.md": "2a03402b704012a626e9351b4db9c05cfd3afd20",
+      "pstack/skills/blast-radius/SKILL.md": "1f5c95140597b8aa42fadf165e1aa0bca01639ff",
+      "pstack/skills/principle-prove-it-works/SKILL.md": "1c293b3c3ad0f7cb021858b17e7588d30a0a1acb",
+      "pstack/skills/correct/SKILL.md": "c45e06f48a0982ae19f92c6e83a8cd05988097a3",
+      "pstack/skills/benchmark-checklist/SKILL.md": "88546fa684c003625a13d61b975ced97b8fcb90e",
+      "pstack/LICENSE": "6b5400237fdf6545be0b8fae370d6f2fcff8fb25"
+    }
+  }
+]
